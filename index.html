@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SmartBot is a beginner-friendly chatbot demo for study help and common questions.">
+  <title>SmartBot — Chat Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-icon">✦</span><span>SmartBot</span></div>
+      <button class="new-chat" id="new-chat">＋ New conversation</button>
+      <p class="side-heading">QUICK TOPICS</p>
+      <button class="topic" data-prompt="Help me with my studies">📚 <span>Study help</span></button>
+      <button class="topic" data-prompt="Give me time management tips">⏰ <span>Time management</span></button>
+      <button class="topic" data-prompt="Explain Java in simple words">💻 <span>Programming</span></button>
+      <div class="side-bottom">
+        <div class="status-dot"></div>
+        <div><strong>Demo assistant</strong><small>Ready to chat</small></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="mobile-brand">✦ SmartBot</div>
+        <div class="assistant-status"><span class="avatar">✦</span><div><strong>SmartBot Assistant</strong><small><span class="online-dot"></span> Online · Demo mode</small></div></div>
+        <button class="clear-btn" id="clear-chat" title="Clear conversation">↻ <span>Clear chat</span></button>
+      </header>
+
+      <section class="chat-area" id="chat-area" aria-live="polite">
+        <div class="welcome" id="welcome">
+          <div class="welcome-mark">✦</div>
+          <p class="eyebrow">YOUR FRIENDLY STUDY COMPANION</p>
+          <h1>Hi there! What can I<br><span>help you with today?</span></h1>
+          <p class="welcome-copy">Ask me a question, explore a topic, or choose a suggestion below to get started.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Help me prepare for exams">📖 <span><strong>Exam preparation</strong><small>Make a simple study plan</small></span> ↗</button>
+            <button class="suggestion" data-prompt="Explain HTML in simple words">🌐 <span><strong>Learn coding</strong><small>Understand programming basics</small></span> ↗</button>
+            <button class="suggestion" data-prompt="Give me time management tips">⏳ <span><strong>Time management</strong><small>Plan a productive day</small></span> ↗</button>
+            <button class="suggestion" data-prompt="Tell me a motivational quote">✨ <span><strong>Get motivated</strong><small>A little encouragement</small></span> ↗</button>
+          </div>
+        </div>
+        <div class="messages" id="messages"></div>
+      </section>
+
+      <footer class="composer-wrap">
+        <form class="composer" id="chat-form">
+          <input id="message-input" type="text" maxlength="500" placeholder="Message SmartBot..." autocomplete="off" aria-label="Type your message">
+          <button type="submit" aria-label="Send message">➤</button>
+        </form>
+        <p class="disclaimer">SmartBot uses prepared demo responses. Check important information with reliable sources.</p>
+      </footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
